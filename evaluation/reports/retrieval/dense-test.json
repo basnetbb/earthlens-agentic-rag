@@ -1,0 +1,4124 @@
+{
+  "chunk_overlap_tokens": 80,
+  "chunk_target_tokens": 600,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "ground_truth": "evaluation/ground_truth/document-retrieval.csv",
+  "metrics": {
+    "answerable_questions": 45,
+    "details": [
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q046",
+        "relevant_section_headings": [
+          "Data Availability and Access"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "55fdbc32-b5ad-5676-bf29-9665e0848534",
+            "component_scores": {
+              "dense_score": 0.564123272895813
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.564123272895813,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.5220805406570435
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5220805406570435,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.45046815276145935
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.45046815276145935,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.42545294761657715
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.42545294761657715,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b1379925-741b-5c42-b494-2f834a19720a",
+            "component_scores": {
+              "dense_score": 0.42125561833381653
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.42125561833381653,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q047",
+        "relevant_section_headings": [
+          "Collection 2 Level-2 Product Generation Time Frames"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "4769edc0-0c17-5b9d-9506-dff9e2005097",
+            "component_scores": {
+              "dense_score": 0.6151875257492065
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6151875257492065,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.34113484621047974
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.34113484621047974,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "b6155c8a-26e9-5845-bbfe-d38eefd3c106",
+            "component_scores": {
+              "dense_score": 0.28490298986434937
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.28490298986434937,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "6d409271-6d14-5f32-8b9c-c69a6072ea1a",
+            "component_scores": {
+              "dense_score": 0.2770382761955261
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.2770382761955261,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          },
+          {
+            "chunk_id": "55fdbc32-b5ad-5676-bf29-9665e0848534",
+            "component_scores": {
+              "dense_score": 0.2620922923088074
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.2620922923088074,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q048",
+        "relevant_section_headings": [
+          "Collection 2 Level-2 Product Generation Time Frames"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "4769edc0-0c17-5b9d-9506-dff9e2005097",
+            "component_scores": {
+              "dense_score": 0.7540216445922852
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7540216445922852,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.4459690451622009
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4459690451622009,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.41314491629600525
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.41314491629600525,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.39402076601982117
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.39402076601982117,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "6d409271-6d14-5f32-8b9c-c69a6072ea1a",
+            "component_scores": {
+              "dense_score": 0.39297986030578613
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.39297986030578613,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_l2_scale_factor"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q049",
+        "relevant_section_headings": [
+          "Collection 2 Level-2 Product Generation Time Frames"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "4769edc0-0c17-5b9d-9506-dff9e2005097",
+            "component_scores": {
+              "dense_score": 0.7430770397186279
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7430770397186279,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.4447658061981201
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4447658061981201,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.4193890392780304
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4193890392780304,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.3918966054916382
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3918966054916382,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.3888293504714966
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3888293504714966,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q050",
+        "relevant_section_headings": [
+          "Collection 2 Level-2 Product Generation Time Frames"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "4769edc0-0c17-5b9d-9506-dff9e2005097",
+            "component_scores": {
+              "dense_score": 0.7697576880455017
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7697576880455017,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.5094003677368164
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5094003677368164,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b6155c8a-26e9-5845-bbfe-d38eefd3c106",
+            "component_scores": {
+              "dense_score": 0.4812244772911072
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4812244772911072,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "6d409271-6d14-5f32-8b9c-c69a6072ea1a",
+            "component_scores": {
+              "dense_score": 0.4788353443145752
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4788353443145752,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.4545387029647827
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4545387029647827,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q051",
+        "relevant_section_headings": [
+          "Metadata"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "0165e29c-d8ea-508a-a9a9-ebbe5b5c6ec9",
+            "component_scores": {
+              "dense_score": 0.7115909457206726
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7115909457206726,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.43833065032958984
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.43833065032958984,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "c9578269-96e4-5967-ad1a-cef29fc3f467",
+            "component_scores": {
+              "dense_score": 0.4329265356063843
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4329265356063843,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "b22dd24a-3b6d-5c39-be81-a965ffb53af2",
+            "component_scores": {
+              "dense_score": 0.39814984798431396
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.39814984798431396,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "55fdbc32-b5ad-5676-bf29-9665e0848534",
+            "component_scores": {
+              "dense_score": 0.3764428496360779
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3764428496360779,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 3,
+        "id": "q052",
+        "relevant_section_headings": [
+          "Documentation"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "0165e29c-d8ea-508a-a9a9-ebbe5b5c6ec9",
+            "component_scores": {
+              "dense_score": 0.6676720380783081
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6676720380783081,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b22dd24a-3b6d-5c39-be81-a965ffb53af2",
+            "component_scores": {
+              "dense_score": 0.5032182931900024
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5032182931900024,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.4932324290275574
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4932324290275574,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "c9578269-96e4-5967-ad1a-cef29fc3f467",
+            "component_scores": {
+              "dense_score": 0.4272071123123169
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4272071123123169,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "0b653fa3-0703-57a3-856c-362c060c32fd",
+            "component_scores": {
+              "dense_score": 0.3693472743034363
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3693472743034363,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 4,
+        "id": "q053",
+        "relevant_section_headings": [
+          "Documentation"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.620827317237854
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.620827317237854,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "55fdbc32-b5ad-5676-bf29-9665e0848534",
+            "component_scores": {
+              "dense_score": 0.5640674233436584
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5640674233436584,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5388042330741882
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5388042330741882,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.5330219864845276
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5330219864845276,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b6155c8a-26e9-5845-bbfe-d38eefd3c106",
+            "component_scores": {
+              "dense_score": 0.515036940574646
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.515036940574646,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q054",
+        "relevant_section_headings": [
+          "Imagery Use"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.6067801713943481
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6067801713943481,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.5837026834487915
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5837026834487915,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b6155c8a-26e9-5845-bbfe-d38eefd3c106",
+            "component_scores": {
+              "dense_score": 0.5552325248718262
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5552325248718262,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5372759699821472
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5372759699821472,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "b1379925-741b-5c42-b494-2f834a19720a",
+            "component_scores": {
+              "dense_score": 0.5258417129516602
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5258417129516602,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q055",
+        "relevant_section_headings": [
+          "Landsat Level-2 Science Products Data Citation Information"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.5844517946243286
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5844517946243286,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.5707024335861206
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5707024335861206,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "0165e29c-d8ea-508a-a9a9-ebbe5b5c6ec9",
+            "component_scores": {
+              "dense_score": 0.4572700262069702
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4572700262069702,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.42733651399612427
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.42733651399612427,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.4039209485054016
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4039209485054016,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q056",
+        "relevant_section_headings": [
+          "Landsat Collection 2 Known Issues"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "b22dd24a-3b6d-5c39-be81-a965ffb53af2",
+            "component_scores": {
+              "dense_score": 0.5643545389175415
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5643545389175415,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.4465274214744568
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4465274214744568,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "0165e29c-d8ea-508a-a9a9-ebbe5b5c6ec9",
+            "component_scores": {
+              "dense_score": 0.41899770498275757
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.41899770498275757,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.36030808091163635
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.36030808091163635,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "0b653fa3-0703-57a3-856c-362c060c32fd",
+            "component_scores": {
+              "dense_score": 0.3334985375404358
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3334985375404358,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q057",
+        "relevant_section_headings": [
+          "Landsat Collection 2 Reprocessing Events"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_l2_science_products"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "0a0dd2bc-564b-525e-b44b-d9b22378d343",
+            "component_scores": {
+              "dense_score": 0.5815585255622864
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5815585255622864,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b22dd24a-3b6d-5c39-be81-a965ffb53af2",
+            "component_scores": {
+              "dense_score": 0.44804710149765015
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.44804710149765015,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "0b653fa3-0703-57a3-856c-362c060c32fd",
+            "component_scores": {
+              "dense_score": 0.4234258234500885
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4234258234500885,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "c9578269-96e4-5967-ad1a-cef29fc3f467",
+            "component_scores": {
+              "dense_score": 0.392139732837677
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.392139732837677,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.34589770436286926
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.34589770436286926,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q058",
+        "relevant_section_headings": [
+          "Landsat Collection 2 Level-1 Quality Assessment Bands"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.6020180583000183
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6020180583000183,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5465866327285767
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5465866327285767,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.523394763469696
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.523394763469696,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5116182565689087
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5116182565689087,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.49642837047576904
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.49642837047576904,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q059",
+        "relevant_section_headings": [
+          "Landsat Collection 2 Level-1 Quality Assessment Bands"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.6512272357940674
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6512272357940674,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.5679196119308472
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5679196119308472,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.548607587814331
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.548607587814331,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5243022441864014
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5243022441864014,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5191432237625122
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5191432237625122,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q060",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6701034307479858
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6701034307479858,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5924772024154663
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5924772024154663,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5900256633758545
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5900256633758545,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5458481311798096
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5458481311798096,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "eedf4a6a-a172-55fd-83b4-0438a901fbd5",
+            "component_scores": {
+              "dense_score": 0.5222029685974121
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5222029685974121,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q061",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6113601922988892
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6113601922988892,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5314676761627197
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5314676761627197,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.48405665159225464
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.48405665159225464,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4814853072166443
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4814853072166443,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.4406915307044983
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4406915307044983,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q062",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.7088454961776733
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7088454961776733,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.6098474860191345
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.6098474860191345,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5350717306137085
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5350717306137085,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.532667338848114
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.532667338848114,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.4743728041648865
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4743728041648865,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q063",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6707756519317627
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6707756519317627,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5824640989303589
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5824640989303589,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5153709650039673
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5153709650039673,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5115496516227722
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5115496516227722,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.49064910411834717
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.49064910411834717,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q064",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.667232871055603
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.667232871055603,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5052516460418701
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5052516460418701,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5009605288505554
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5009605288505554,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.4580206871032715
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4580206871032715,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4460102319717407
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4460102319717407,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q065",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.7234896421432495
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7234896421432495,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5765022039413452
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5765022039413452,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5572774410247803
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5572774410247803,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5524553060531616
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5524553060531616,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5323891639709473
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5323891639709473,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q066",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6765906810760498
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6765906810760498,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5924386978149414
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5924386978149414,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5245144367218018
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5245144367218018,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5215492248535156
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5215492248535156,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.51529461145401
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.51529461145401,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q067",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6062774658203125
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6062774658203125,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.4937153458595276
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4937153458595276,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.49234485626220703
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.49234485626220703,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.48882848024368286
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.48882848024368286,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.44990208745002747
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.44990208745002747,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q068",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.676652193069458
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.676652193069458,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5348120927810669
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5348120927810669,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5237770080566406
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5237770080566406,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5095301866531372
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5095301866531372,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.45785582065582275
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.45785582065582275,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q069",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6081387400627136
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6081387400627136,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5567637085914612
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5567637085914612,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5211297273635864
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5211297273635864,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.5138999223709106
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5138999223709106,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5022265911102295
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5022265911102295,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q070",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.7307274341583252
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7307274341583252,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5668737888336182
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5668737888336182,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.540605902671814
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.540605902671814,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5351060628890991
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5351060628890991,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.5093194246292114
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5093194246292114,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q071",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6898267865180969
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6898267865180969,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5766160488128662
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5766160488128662,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5097342133522034
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5097342133522034,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.49969273805618286
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.49969273805618286,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.49535563588142395
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.49535563588142395,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q072",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6590044498443604
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6590044498443604,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5278204083442688
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5278204083442688,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5234379172325134
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5234379172325134,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.5100215077400208
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5100215077400208,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.4709329307079315
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4709329307079315,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q073",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6639792323112488
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6639792323112488,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.49298179149627686
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.49298179149627686,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.47934502363204956
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.47934502363204956,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.42496252059936523
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.42496252059936523,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4104747176170349
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4104747176170349,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q074",
+        "relevant_section_headings": [
+          "Pixel Quality Assessment Band (QA_PIXEL)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.5525219440460205
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5525219440460205,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5196407437324524
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5196407437324524,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.4958806037902832
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4958806037902832,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4371812343597412
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4371812343597412,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.3752155303955078
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3752155303955078,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 2,
+        "id": "q075",
+        "relevant_section_headings": [
+          "Radiometric Saturation Quality Assessment Band (QA_RADSAT)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5343728065490723
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5343728065490723,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.4757709503173828
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4757709503173828,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.44122514128685
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.44122514128685,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.43520957231521606
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.43520957231521606,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4210030138492584
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4210030138492584,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 2,
+        "id": "q076",
+        "relevant_section_headings": [
+          "Radiometric Saturation Quality Assessment Band (QA_RADSAT)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.5756577253341675
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5756577253341675,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.5688068866729736
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5688068866729736,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.48959213495254517
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.48959213495254517,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.4753168225288391
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4753168225288391,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.4667183756828308
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4667183756828308,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q077",
+        "relevant_section_headings": [
+          "Radiometric Saturation Quality Assessment Band (QA_RADSAT)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.7012457251548767
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7012457251548767,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6705349087715149
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.6705349087715149,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.6220722198486328
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.6220722198486328,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.590971827507019
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.590971827507019,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.57651287317276
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.57651287317276,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 2,
+        "id": "q078",
+        "relevant_section_headings": [
+          "Radiometric Saturation Quality Assessment Band (QA_RADSAT)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.6673295497894287
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6673295497894287,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.6565659046173096
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.6565659046173096,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.610136866569519
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.610136866569519,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.6084049940109253
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.6084049940109253,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5019270181655884
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5019270181655884,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 4,
+        "id": "q079",
+        "relevant_section_headings": [
+          "Radiometric Saturation Quality Assessment Band (QA_RADSAT)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.5700917840003967
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5700917840003967,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5426468849182129
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5426468849182129,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5113259553909302
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5113259553909302,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.49570369720458984
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.49570369720458984,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.4884887933731079
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4884887933731079,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q080",
+        "relevant_section_headings": [
+          "Radiometric Saturation Quality Assessment Band (QA_RADSAT)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.6706267595291138
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6706267595291138,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.6483719348907471
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.6483719348907471,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.6259726285934448
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.6259726285934448,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5747365355491638
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5747365355491638,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.503777801990509
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.503777801990509,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q081",
+        "relevant_section_headings": [
+          "Landsat Collection 2 Level-2 Quality Assessment Bands"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.6589342355728149
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6589342355728149,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5962159633636475
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5962159633636475,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "edeac966-455d-529e-bab0-c24b95841c62",
+            "component_scores": {
+              "dense_score": 0.5323547124862671
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5323547124862671,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5292737483978271
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5292737483978271,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.5167708396911621
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5167708396911621,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q082",
+        "relevant_section_headings": [
+          "Landsat Collection 2 Level-2 Quality Assessment Bands"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.6631805896759033
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6631805896759033,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.578718900680542
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.578718900680542,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5531396865844727
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5531396865844727,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.5325615406036377
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5325615406036377,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.5215600728988647
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5215600728988647,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q083",
+        "relevant_section_headings": [
+          "Landsat Collection 2 Level-2 Quality Assessment Bands"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.6050189733505249
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6050189733505249,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.5724589824676514
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5724589824676514,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "1ea70192-7f9f-55ac-a96a-8dcbabdbe0ec",
+            "component_scores": {
+              "dense_score": 0.5693920850753784
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5693920850753784,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.5329901576042175
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.5329901576042175,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "eedf4a6a-a172-55fd-83b4-0438a901fbd5",
+            "component_scores": {
+              "dense_score": 0.5314809083938599
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.5314809083938599,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q084",
+        "relevant_section_headings": [
+          "Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) \u2013 Landsat 8-9 only"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.6198275089263916
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6198275089263916,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.4341834783554077
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4341834783554077,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "eedf4a6a-a172-55fd-83b4-0438a901fbd5",
+            "component_scores": {
+              "dense_score": 0.38607057929039
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.38607057929039,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.3733566701412201
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3733566701412201,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "edeac966-455d-529e-bab0-c24b95841c62",
+            "component_scores": {
+              "dense_score": 0.3305526077747345
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3305526077747345,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q085",
+        "relevant_section_headings": [
+          "Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) \u2013 Landsat 8-9 only"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.7303372621536255
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7303372621536255,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5345569849014282
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5345569849014282,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4574236571788788
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4574236571788788,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.4471873641014099
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4471873641014099,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.4314197897911072
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.4314197897911072,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q086",
+        "relevant_section_headings": [
+          "Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) \u2013 Landsat 8-9 only"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.7122966051101685
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.7122966051101685,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5352444648742676
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5352444648742676,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4737544059753418
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.4737544059753418,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.47020912170410156
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.47020912170410156,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.46354448795318604
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.46354448795318604,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q087",
+        "relevant_section_headings": [
+          "Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) \u2013 Landsat 8-9 only"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.6612961888313293
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6612961888313293,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.5068268775939941
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5068268775939941,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.45318347215652466
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.45318347215652466,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.4523170590400696
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4523170590400696,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.43132150173187256
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.43132150173187256,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q088",
+        "relevant_section_headings": [
+          "Surface Reflectance Cloud Quality Assessment Band (SR_Cloud_QA) \u2013 Landsat 4-7 only"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.6640005707740784
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.6640005707740784,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.5645290613174438
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.5645290613174438,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.5307888984680176
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.5307888984680176,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.4992263913154602
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.4992263913154602,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "eedf4a6a-a172-55fd-83b4-0438a901fbd5",
+            "component_scores": {
+              "dense_score": 0.49414029717445374
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.49414029717445374,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q089",
+        "relevant_section_headings": [
+          "Surface Temperature Uncertainty Band (ST_QA)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "eedf4a6a-a172-55fd-83b4-0438a901fbd5",
+            "component_scores": {
+              "dense_score": 0.5800511837005615
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5800511837005615,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.3702499270439148
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.3702499270439148,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.330771803855896
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.330771803855896,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.318328320980072
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.318328320980072,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.2765565514564514
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.2765565514564514,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": true,
+        "first_relevant_rank": 1,
+        "id": "q090",
+        "relevant_section_headings": [
+          "Surface Temperature Uncertainty Band (ST_QA)"
+        ],
+        "relevant_source_ids": [
+          "usgs_landsat_c2_qa_bands"
+        ],
+        "retrieved": [
+          {
+            "chunk_id": "eedf4a6a-a172-55fd-83b4-0438a901fbd5",
+            "component_scores": {
+              "dense_score": 0.5534785985946655
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5534785985946655,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.4111926257610321
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4111926257610321,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.3252258896827698
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.3252258896827698,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.3241692781448364
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3241692781448364,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.2642131447792053
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.2642131447792053,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q096",
+        "retrieved": [
+          {
+            "chunk_id": "1ea70192-7f9f-55ac-a96a-8dcbabdbe0ec",
+            "component_scores": {
+              "dense_score": 0.2815072536468506
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.2815072536468506,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.22345198690891266
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.22345198690891266,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.19616276025772095
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.19616276025772095,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "3cbeab9b-58a4-5f39-97d2-f23fe1613a4a",
+            "component_scores": {
+              "dense_score": 0.19360536336898804
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.19360536336898804,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "6d409271-6d14-5f32-8b9c-c69a6072ea1a",
+            "component_scores": {
+              "dense_score": 0.19123633205890656
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.19123633205890656,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_l2_scale_factor",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q097",
+        "retrieved": [
+          {
+            "chunk_id": "3cbeab9b-58a4-5f39-97d2-f23fe1613a4a",
+            "component_scores": {
+              "dense_score": 0.30537739396095276
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.30537739396095276,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.16609594225883484
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.16609594225883484,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b6155c8a-26e9-5845-bbfe-d38eefd3c106",
+            "component_scores": {
+              "dense_score": 0.15692204236984253
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.15692204236984253,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "1ea70192-7f9f-55ac-a96a-8dcbabdbe0ec",
+            "component_scores": {
+              "dense_score": 0.1494322419166565
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.1494322419166565,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.13214713335037231
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.13214713335037231,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q098",
+        "retrieved": [
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.15769508481025696
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.15769508481025696,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.15434102714061737
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.15434102714061737,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "0165e29c-d8ea-508a-a9a9-ebbe5b5c6ec9",
+            "component_scores": {
+              "dense_score": 0.12697894871234894
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.12697894871234894,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.12033809721469879
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.12033809721469879,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "6d409271-6d14-5f32-8b9c-c69a6072ea1a",
+            "component_scores": {
+              "dense_score": 0.10788866877555847
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.10788866877555847,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q099",
+        "retrieved": [
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.18597880005836487
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.18597880005836487,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.17718002200126648
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.17718002200126648,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.15981468558311462
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.15981468558311462,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "55fdbc32-b5ad-5676-bf29-9665e0848534",
+            "component_scores": {
+              "dense_score": 0.15357083082199097
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.15357083082199097,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b1379925-741b-5c42-b494-2f834a19720a",
+            "component_scores": {
+              "dense_score": 0.13284753262996674
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.13284753262996674,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q100",
+        "retrieved": [
+          {
+            "chunk_id": "55fdbc32-b5ad-5676-bf29-9665e0848534",
+            "component_scores": {
+              "dense_score": 0.2416340559720993
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.2416340559720993,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.21466398239135742
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.21466398239135742,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.17393600940704346
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.17393600940704346,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.1739213466644287
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.1739213466644287,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b6155c8a-26e9-5845-bbfe-d38eefd3c106",
+            "component_scores": {
+              "dense_score": 0.1615200936794281
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.1615200936794281,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q101",
+        "retrieved": [
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.40511655807495117
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.40511655807495117,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.3964904546737671
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.3964904546737671,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.32570695877075195
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.32570695877075195,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.3161805272102356
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3161805272102356,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b22dd24a-3b6d-5c39-be81-a965ffb53af2",
+            "component_scores": {
+              "dense_score": 0.3048662841320038
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3048662841320038,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q102",
+        "retrieved": [
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.36261746287345886
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.36261746287345886,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.3248673975467682
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.3248673975467682,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "edeac966-455d-529e-bab0-c24b95841c62",
+            "component_scores": {
+              "dense_score": 0.31745558977127075
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.31745558977127075,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "3cbeab9b-58a4-5f39-97d2-f23fe1613a4a",
+            "component_scores": {
+              "dense_score": 0.29944413900375366
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.29944413900375366,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.28885960578918457
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.28885960578918457,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q103",
+        "retrieved": [
+          {
+            "chunk_id": "b1379925-741b-5c42-b494-2f834a19720a",
+            "component_scores": {
+              "dense_score": 0.39677512645721436
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.39677512645721436,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "b22dd24a-3b6d-5c39-be81-a965ffb53af2",
+            "component_scores": {
+              "dense_score": 0.3261212110519409
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.3261212110519409,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "0a0dd2bc-564b-525e-b44b-d9b22378d343",
+            "component_scores": {
+              "dense_score": 0.3009245693683624
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.3009245693683624,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.2816588878631592
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.2816588878631592,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "1ea70192-7f9f-55ac-a96a-8dcbabdbe0ec",
+            "component_scores": {
+              "dense_score": 0.23226815462112427
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.23226815462112427,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_l2_scale_factor"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q104",
+        "retrieved": [
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.3312128484249115
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.3312128484249115,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.2993581295013428
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.2993581295013428,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.2769642770290375
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.2769642770290375,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "b22dd24a-3b6d-5c39-be81-a965ffb53af2",
+            "component_scores": {
+              "dense_score": 0.27603888511657715
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.27603888511657715,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.2690199911594391
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.2690199911594391,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q105",
+        "retrieved": [
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.30964839458465576
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.30964839458465576,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "edeac966-455d-529e-bab0-c24b95841c62",
+            "component_scores": {
+              "dense_score": 0.28612983226776123
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.28612983226776123,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.26916173100471497
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.26916173100471497,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "1ea70192-7f9f-55ac-a96a-8dcbabdbe0ec",
+            "component_scores": {
+              "dense_score": 0.2540174424648285
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.2540174424648285,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.23918616771697998
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.23918616771697998,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q106",
+        "retrieved": [
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4127209782600403
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.4127209782600403,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.40769368410110474
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.40769368410110474,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.3521058261394501
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.3521058261394501,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.3300023078918457
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3300023078918457,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f6636c37-d707-5c3c-b667-b9e1cfab0aa6",
+            "component_scores": {
+              "dense_score": 0.3192899227142334
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3192899227142334,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q107",
+        "retrieved": [
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.32943397760391235
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.32943397760391235,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.3198315501213074
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.3198315501213074,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.3018302619457245
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.3018302619457245,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "13a33093-ff20-5a2f-b9e2-69f0d43b160e",
+            "component_scores": {
+              "dense_score": 0.28589218854904175
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.28589218854904175,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.26135194301605225
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.26135194301605225,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q108",
+        "retrieved": [
+          {
+            "chunk_id": "3cbeab9b-58a4-5f39-97d2-f23fe1613a4a",
+            "component_scores": {
+              "dense_score": 0.5722174644470215
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.5722174644470215,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "1ea70192-7f9f-55ac-a96a-8dcbabdbe0ec",
+            "component_scores": {
+              "dense_score": 0.3524647355079651
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.3524647355079651,
+            "source_id": "usgs_landsat_l2_scale_factor"
+          },
+          {
+            "chunk_id": "edeac966-455d-529e-bab0-c24b95841c62",
+            "component_scores": {
+              "dense_score": 0.3115972578525543
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.3115972578525543,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b6155c8a-26e9-5845-bbfe-d38eefd3c106",
+            "component_scores": {
+              "dense_score": 0.3029747009277344
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3029747009277344,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "a2efb0df-6806-5fb8-a292-1473ac7c7ff3",
+            "component_scores": {
+              "dense_score": 0.28713762760162354
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.28713762760162354,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_l2_scale_factor",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q109",
+        "retrieved": [
+          {
+            "chunk_id": "957d317e-82bb-5de3-894b-a2bca9f68f56",
+            "component_scores": {
+              "dense_score": 0.42352551221847534
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.42352551221847534,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.4114084839820862
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.4114084839820862,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "b1379925-741b-5c42-b494-2f834a19720a",
+            "component_scores": {
+              "dense_score": 0.37751293182373047
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.37751293182373047,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "d54ad54c-5caf-5451-9834-2caff27fac7a",
+            "component_scores": {
+              "dense_score": 0.3728267252445221
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3728267252445221,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "0a0dd2bc-564b-525e-b44b-d9b22378d343",
+            "component_scores": {
+              "dense_score": 0.3726212680339813
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.3726212680339813,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_l2_science_products"
+        ]
+      },
+      {
+        "answerable": false,
+        "id": "q110",
+        "retrieved": [
+          {
+            "chunk_id": "03dfeea6-53bc-5948-b910-4e758d6758bd",
+            "component_scores": {
+              "dense_score": 0.4064166247844696
+            },
+            "method": "dense",
+            "rank": 1,
+            "score": 0.4064166247844696,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "f5010cbf-6c8c-5f78-8e58-8992f6fd9729",
+            "component_scores": {
+              "dense_score": 0.38820868730545044
+            },
+            "method": "dense",
+            "rank": 2,
+            "score": 0.38820868730545044,
+            "source_id": "usgs_landsat_c2_l2_science_products"
+          },
+          {
+            "chunk_id": "99e25eb8-3f28-5956-82ae-40fa4acb2444",
+            "component_scores": {
+              "dense_score": 0.36622142791748047
+            },
+            "method": "dense",
+            "rank": 3,
+            "score": 0.36622142791748047,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "dc28d9a9-87b6-586e-870d-bb6c04031fe3",
+            "component_scores": {
+              "dense_score": 0.3593747615814209
+            },
+            "method": "dense",
+            "rank": 4,
+            "score": 0.3593747615814209,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          },
+          {
+            "chunk_id": "121fb45e-74ec-528f-93d6-2a61a4b6402f",
+            "component_scores": {
+              "dense_score": 0.34731101989746094
+            },
+            "method": "dense",
+            "rank": 5,
+            "score": 0.34731101989746094,
+            "source_id": "usgs_landsat_c2_qa_bands"
+          }
+        ],
+        "retrieved_source_ids": [
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_l2_science_products",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands",
+          "usgs_landsat_c2_qa_bands"
+        ]
+      }
+    ],
+    "hit_rate_at_5": 1.0,
+    "mrr": 0.9185185185185184,
+    "ndcg_at_5": 0.9389809417080258,
+    "questions": 60,
+    "unanswerable_false_positive_rate": 1.0,
+    "unanswerable_questions": 15
+  },
+  "reranker_max_length": null,
+  "reranker_model": null,
+  "reranker_revision": null,
+  "retrieval_configuration": {
+    "method": "dense",
+    "top_k": 5
+  },
+  "retrieval_mode": "dense",
+  "schema_version": 2,
+  "split": "test",
+  "top_k": 5
+}

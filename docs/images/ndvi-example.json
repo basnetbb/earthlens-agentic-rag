@@ -1,0 +1,76 @@
+{
+  "acquired_at": "2024-07-18T18:49:19.463555+00:00",
+  "attribution": "Landsat data courtesy of the U.S. Geological Survey.",
+  "bbox_area_km2": 17.04432036325836,
+  "bbox_wgs84": [
+    -120.6,
+    46.55,
+    -120.55,
+    46.59
+  ],
+  "collection_id": "landsat-c2-l2",
+  "description": "NDVI derived from a real Landsat 9 Collection 2 Level-2 scene.",
+  "item_id": "LC09_L2SP_045028_20240718_02_T1",
+  "platform": "landsat-9",
+  "processing": {
+    "algorithm": "normalized_difference_vegetation_index",
+    "algorithm_version": "landsat-c2-l2-ndvi-v1",
+    "cirrus_masked": false,
+    "crs": "EPSG:32610",
+    "processing_bounds": [
+      683849.5271943468,
+      5157957.466132709,
+      687817.7009105,
+      5162519.808598472
+    ],
+    "qa_pixel_masked_bits": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    "qa_radsat_masked_bits": [
+      3,
+      4
+    ],
+    "raster_shape": [
+      152,
+      132
+    ],
+    "raster_transform": [
+      30.0,
+      0.0,
+      683835.0,
+      0.0,
+      -30.0,
+      5162535.0
+    ],
+    "reflectance_offset": -0.2,
+    "reflectance_scale": 2.75e-05,
+    "water_masked": false
+  },
+  "results": {
+    "masked_pixel_fraction": 0.0,
+    "statistics": {
+      "maximum": 0.8867460656955669,
+      "mean": 0.4801043483743695,
+      "median": 0.4627242437783789,
+      "minimum": -0.11591334581438932,
+      "percentile_05": 0.21527210404457803,
+      "percentile_95": 0.7798779022074931,
+      "standard_deviation": 0.17121075541148262
+    },
+    "total_pixel_count": 20064,
+    "valid_pixel_count": 20064
+  },
+  "scene_cloud_cover_percent": 0.18,
+  "schema_version": 1,
+  "source_asset_keys": {
+    "nir": "nir08",
+    "qa_pixel": "qa_pixel",
+    "qa_radsat": "qa_radsat",
+    "red": "red"
+  },
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_045028_20240718_02_T1"
+}

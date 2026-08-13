@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "id": "LC09_L2SP_047027_20240716_02_T1",
+  "collection": "landsat-c2-l2",
+  "bbox": [-123.1, 47.0, -121.9, 48.1],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [[[-123.1, 47.0], [-121.9, 47.0], [-121.9, 48.1], [-123.1, 48.1], [-123.1, 47.0]]]
+  },
+  "properties": {
+    "datetime": "2024-07-16T18:50:01.000000Z",
+    "platform": "landsat-9",
+    "eo:cloud_cover": 7.21
+  },
+  "assets": {
+    "red": {"href": "https://example.test/red.tif"},
+    "nir08": {"href": "https://example.test/nir.tif"},
+    "qa_pixel": {"href": "https://example.test/qa_pixel.tif"},
+    "qa_radsat": {"href": "https://example.test/qa_radsat.tif"},
+    "rendered_preview": {"href": "https://example.test/preview.png"}
+  }
+}

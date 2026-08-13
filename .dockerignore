@@ -1,0 +1,24 @@
+.git
+.github
+.env
+.env.*
+.env *
+!.env.example
+.venv
+ui
+.mypy_cache
+.pytest_cache
+.ruff_cache
+artifacts
+build
+dist
+evaluation/reports/generated
+htmlcov
+__pycache__
+*.egg-info
+*.py[cod]
+*.tif
+*.tiff
+*.npy
+*.npz
+*.parquet

@@ -1,0 +1,111 @@
+id,question,relevant_source_ids,relevant_section_headings,split,category,answerable,expected_terms,review_status
+q001,What scale factor is applied to Collection 2 surface reflectance pixels?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,0.0000275,reviewed
+q002,What additive offset is used for Collection 2 surface reflectance?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,-0.2,reviewed
+q003,What equation converts a Level-2 digital number to a physical value?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,procedural,true,dn * scale_factor + offset,reviewed
+q004,What reflectance results from the example DN value 18639?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,0.313,reviewed
+q005,What scale factor is used for Collection 2 surface temperature?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,0.00341802,reviewed
+q006,What offset is added when scaling Collection 2 surface temperature?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,149,reviewed
+q007,What temperature results from scaling the example DN 44947?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,302.6 kelvin,reviewed
+q008,Why are Level-2 products delivered as scaled integers?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,procedural,true,saves disk space|faster download times,reviewed
+q009,What integer depth is commonly used for Level-2 delivery?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,16-bit integer,reviewed
+q010,What is the documented valid range for scaled surface reflectance in the FAQ?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,7273-43636,reviewed
+q011,What fill value does the scale-factor FAQ give for surface reflectance?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,fill value|0,reviewed
+q012,What scale factor applies to provisional aquatic reflectance layers?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,0.00001,reviewed
+q013,What scale factor applies to RHORC layers in the aquatic package?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,0.0001,reviewed
+q014,What water-leaving reflectance results from an aquatic-reflectance value of 3000?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,factual,true,0.0300,reviewed
+q015,How did the historic Collection 1 surface-reflectance factor differ from Collection 2?,usgs_landsat_l2_scale_factor,How do I use a scale factor with Landsat Level-2 science products?,tuning,comparison,true,0.0001|0.0000275,reviewed
+q016,What physical quantity does Landsat surface reflectance measure?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,factual,true,fraction of incoming solar radiation,reviewed
+q017,Why do the surface-reflectance algorithms correct atmospheric effects?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,procedural,true,reliably characterize|land surface,reviewed
+q018,Which atmospheric constituents are addressed by surface-reflectance correction?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,factual,true,gases|aerosols|water vapor,reviewed
+q019,What fill value is listed for Collection 2 surface reflectance?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,factual,true,fill value|0,reviewed
+q020,What data type is used by Collection 2 surface reflectance?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,factual,true,unsigned 16 bit integer,reviewed
+q021,What valid range is listed for Collection 2 surface reflectance on the product page?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,factual,true,1-65455,reviewed
+q022,Which quality bands accompany Collection 2 surface reflectance?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,factual,true,qa_pixel|qa_radsat|sr_qa_aerosol,reviewed
+q023,How do the Collection 1 and Collection 2 surface-reflectance fill values differ?,usgs_landsat_c2_l2_science_products,Surface Reflectance,tuning,comparison,true,0|-9999,reviewed
+q024,What does the Landsat surface-temperature product measure?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,earth’s surface temperature,reviewed
+q025,What unit is used for the surface-temperature product?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,kelvin,reviewed
+q026,How can surface temperature support crop monitoring?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,procedural,true,crop and vegetation health,reviewed
+q027,Which extreme heat events are named as surface-temperature applications?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,volcanic eruptions|wildfires,reviewed
+q028,Why can a surface-temperature product be unavailable?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,procedural,true,auxiliary data is missing,reviewed
+q029,What fill value is listed for Collection 2 surface temperature?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,fill value|0,reviewed
+q030,What data type stores Collection 2 surface temperature?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,unsigned 16-bit integer,reviewed
+q031,What valid range is listed for Collection 2 surface temperature?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,1-65535,reviewed
+q032,Which atmospheric reanalysis source covers 2000 to the present?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,geos-5 fp-it,reviewed
+q033,Which atmospheric reanalysis source covers 1982 through 1999?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,factual,true,merra-2,reviewed
+q034,Which atmospheric reanalysis source is listed for Collection 1 surface temperature?,usgs_landsat_c2_l2_science_products,Surface Temperature,tuning,comparison,true,narr,reviewed
+q035,What solar zenith angle constraint applies to Level-2 input generation?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products,tuning,factual,true,<76 degrees,reviewed
+q036,Which algorithm generates Landsat 8 and 9 OLI surface reflectance?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products,tuning,factual,true,lasrc,reviewed
+q037,Which LaSRC version is identified on the Level-2 product page?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products,tuning,factual,true,1.5.0,reviewed
+q038,Which algorithm generates Landsat 4 through 7 surface reflectance?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products,tuning,factual,true,ledaps,reviewed
+q039,Which LEDAPS version is identified on the Level-2 product page?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products,tuning,factual,true,3.4.0,reviewed
+q040,Which algorithm version produces Landsat 4 through 9 surface temperature?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products,tuning,factual,true,1.3.0,reviewed
+q041,What does CEOS Analysis Ready Data certification recognize?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products,tuning,procedural,true,immediate analysis|minimum user effort,reviewed
+q042,Do users need to download auxiliary atmospheric data to use Level-2 products?,usgs_landsat_c2_l2_science_products,Atmospheric Auxiliary Data,tuning,ambiguous,true,not necessary,reviewed
+q043,Why does USGS use atmospheric auxiliary inputs for Level-2 processing?,usgs_landsat_c2_l2_science_products,Atmospheric Auxiliary Data,tuning,procedural,true,surface reflectance|surface temperature,reviewed
+q044,Where are Collection 2 Level-2 products available?,usgs_landsat_c2_l2_science_products,Data Availability and Access,tuning,factual,true,earthexplorer,reviewed
+q045,Which Landsat dataset groups can be selected in EarthExplorer?,usgs_landsat_c2_l2_science_products,Data Availability and Access,tuning,factual,true,landsat 8-9|landsat 7|landsat 4-5 tm,reviewed
+q046,Since what year has the Landsat no-cost open data policy remained intact?,usgs_landsat_c2_l2_science_products,Data Availability and Access,test,factual,true,2008,reviewed
+q047,How soon are Level-2 products typically available after Tier processing?,usgs_landsat_c2_l2_science_products,Collection 2 Level-2 Product Generation Time Frames,test,factual,true,24-72 hours,reviewed
+q048,How long can Landsat 8 take to reach a Tier 1 or Tier 2 product?,usgs_landsat_c2_l2_science_products,Collection 2 Level-2 Product Generation Time Frames,test,factual,true,14-16 days,reviewed
+q049,How long can Landsat 9 take to reach a Tier 1 or Tier 2 product?,usgs_landsat_c2_l2_science_products,Collection 2 Level-2 Product Generation Time Frames,test,factual,true,4-6 hours,reviewed
+q050,How long does Landsat 9 take to process to a Level-2 product?,usgs_landsat_c2_l2_science_products,Collection 2 Level-2 Product Generation Time Frames,test,factual,true,approximately 3 days,reviewed
+q051,Which metadata file formats are included in Collection 2 products?,usgs_landsat_c2_l2_science_products,Metadata,test,factual,true,mtl|xml,reviewed
+q052,Which document provides a detailed description of Collection 2 image and metadata files?,usgs_landsat_c2_l2_science_products,Documentation,test,factual,true,cog data format control book,reviewed
+q053,What DOI is listed for the Landsat 8 and 9 Level-2 dataset?,usgs_landsat_c2_l2_science_products,Documentation,test,factual,true,10.5066/p9ogbgm6,reviewed
+q054,What optional credit is suggested for Landsat Collection 2 Level-2 imagery?,usgs_landsat_c2_l2_science_products,Imagery Use,test,factual,true,courtesy of the u.s. geological survey,reviewed
+q055,Are there restrictions on using Landsat products according to the citation section?,usgs_landsat_c2_l2_science_products,Landsat Level-2 Science Products Data Citation Information,test,ambiguous,true,no restrictions,reviewed
+q056,Where does USGS publish information about Collection 2 artifacts and corrections?,usgs_landsat_c2_l2_science_products,Landsat Collection 2 Known Issues,test,procedural,true,known issues page,reviewed
+q057,Where can users learn which Collection 2 scenes were reprocessed?,usgs_landsat_c2_l2_science_products,Landsat Collection 2 Reprocessing Events,test,procedural,true,reprocessing events,reviewed
+q058,Are QA_PIXEL and QA_RADSAT changed during Level-2 processing?,usgs_landsat_c2_qa_bands,Landsat Collection 2 Level-1 Quality Assessment Bands,test,comparison,true,carried through unchanged,reviewed
+q059,During which product level are QA_PIXEL and QA_RADSAT created?,usgs_landsat_c2_qa_bands,Landsat Collection 2 Level-1 Quality Assessment Bands,test,factual,true,level 1 product generation,reviewed
+q060,What does the QA_PIXEL band describe?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,quality of each pixel,reviewed
+q061,How are multiple QA_PIXEL conditions encoded?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,procedural,true,bit-packed,reviewed
+q062,Which QA_PIXEL bit identifies fill data?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,0|fill,reviewed
+q063,Which QA_PIXEL bit marks a dilated cloud?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,1|dilated cloud,reviewed
+q064,Which QA_PIXEL bit flags high-confidence cirrus?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,2|cirrus,reviewed
+q065,Which QA_PIXEL bit flags high-confidence cloud?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,3|cloud,reviewed
+q066,Which QA_PIXEL bit flags high-confidence cloud shadow?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,4|cloud shadow,reviewed
+q067,Which QA_PIXEL bit flags high-confidence snow cover?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,5|snow,reviewed
+q068,What does a value of one in QA_PIXEL clear bit 6 mean?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,cloud and dilated cloud bits are not set,reviewed
+q069,Which QA_PIXEL bit distinguishes water?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,7|water,reviewed
+q070,Which QA_PIXEL bits encode cloud confidence?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,8-9|cloud confidence,reviewed
+q071,Which QA_PIXEL bits encode cloud-shadow confidence?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,10-11|cloud shadow confidence,reviewed
+q072,Which QA_PIXEL bits encode snow and ice confidence?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,12-13|snow/ice confidence,reviewed
+q073,Which QA_PIXEL bits encode cirrus confidence?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,factual,true,14-15|cirrus confidence,reviewed
+q074,Does the QA_PIXEL clear bit alone guarantee a valid NDVI observation?,usgs_landsat_c2_qa_bands,Pixel Quality Assessment Band (QA_PIXEL),test,ambiguous,true,cloud and dilated cloud bits,reviewed
+q075,What does QA_RADSAT indicate?,usgs_landsat_c2_qa_bands,Radiometric Saturation Quality Assessment Band (QA_RADSAT),test,factual,true,sensor bands are saturated,reviewed
+q076,What condition sets the Landsat 8 and 9 terrain-occlusion bit?,usgs_landsat_c2_qa_bands,Radiometric Saturation Quality Assessment Band (QA_RADSAT),test,factual,true,terrain is not visible,reviewed
+q077,Which QA_RADSAT bit represents Landsat 8 and 9 terrain occlusion?,usgs_landsat_c2_qa_bands,Radiometric Saturation Quality Assessment Band (QA_RADSAT),test,factual,true,11|terrain occlusion,reviewed
+q078,Which QA_RADSAT bit reports Band 9 saturation?,usgs_landsat_c2_qa_bands,Radiometric Saturation Quality Assessment Band (QA_RADSAT),test,factual,true,8|band 9,reviewed
+q079,What does the dropped-pixel flag mean for Landsat 1 through 7?,usgs_landsat_c2_qa_bands,Radiometric Saturation Quality Assessment Band (QA_RADSAT),test,factual,true,detector has no value,reviewed
+q080,Which QA_RADSAT bits correspond to Bands 1 through 7 saturation?,usgs_landsat_c2_qa_bands,Radiometric Saturation Quality Assessment Band (QA_RADSAT),test,factual,true,0|1|2|3|4|5|6,reviewed
+q081,Which additional quality band accompanies Landsat 8 and 9 surface reflectance?,usgs_landsat_c2_qa_bands,Landsat Collection 2 Level-2 Quality Assessment Bands,test,factual,true,sr_qa_aerosol,reviewed
+q082,Which cloud quality band is limited to Landsat 4 through 7?,usgs_landsat_c2_qa_bands,Landsat Collection 2 Level-2 Quality Assessment Bands,test,factual,true,sr_cloud_qa,reviewed
+q083,Which uncertainty band accompanies Landsat 4 through 9 surface temperature?,usgs_landsat_c2_qa_bands,Landsat Collection 2 Level-2 Quality Assessment Bands,test,factual,true,st_qa,reviewed
+q084,What does SR_QA_AEROSOL say about an aerosol observation?,usgs_landsat_c2_qa_bands,Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) – Landsat 8-9 only,test,factual,true,valid retrieval|interpolated,reviewed
+q085,Which SR_QA_AEROSOL bit marks a valid aerosol retrieval?,usgs_landsat_c2_qa_bands,Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) – Landsat 8-9 only,test,factual,true,1|valid aerosol retrieval,reviewed
+q086,Which SR_QA_AEROSOL bit marks interpolated aerosol?,usgs_landsat_c2_qa_bands,Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) – Landsat 8-9 only,test,factual,true,5|interpolated aerosol,reviewed
+q087,Which SR_QA_AEROSOL bits encode aerosol level?,usgs_landsat_c2_qa_bands,Surface Reflectance Aerosol Quality Assessment Band (SR_QA_AEROSOL) – Landsat 8-9 only,test,factual,true,6|7|aerosol level,reviewed
+q088,How does SR_CLOUD_QA generation differ from QA_PIXEL generation?,usgs_landsat_c2_qa_bands,Surface Reflectance Cloud Quality Assessment Band (SR_Cloud_QA) – Landsat 4-7 only,test,comparison,true,ledaps|level-1,reviewed
+q089,What does a larger ST_QA value imply?,usgs_landsat_c2_qa_bands,Surface Temperature Uncertainty Band (ST_QA),test,factual,true,greater uncertainty,reviewed
+q090,When is the ST_QA band not provided?,usgs_landsat_c2_qa_bands,Surface Temperature Uncertainty Band (ST_QA),test,factual,true,sr-only product,reviewed
+q091,What is the Sentinel-2 red-edge band number?,,,tuning,unanswerable,false,,reviewed
+q092,Which MODIS product provides daily snow cover?,,,tuning,unanswerable,false,,reviewed
+q093,What was cloud cover over Boston yesterday?,,,tuning,unanswerable,false,,reviewed
+q094,Can these documents diagnose a failed satellite receiver?,,,tuning,unanswerable,false,,reviewed
+q095,What is the current price of a Landsat ground station?,,,tuning,unanswerable,false,,reviewed
+q096,How should I calibrate a commercial drone camera?,,,test,unanswerable,false,,reviewed
+q097,What is tomorrow's weather forecast for New York?,,,test,unanswerable,false,,reviewed
+q098,Which Python package should I install for vector tiles?,,,test,unanswerable,false,,reviewed
+q099,Who won the latest satellite launch contract?,,,test,unanswerable,false,,reviewed
+q100,What is the password for EarthExplorer?,,,test,unanswerable,false,,reviewed
+q101,Can EarthLens provide legal advice about imagery ownership?,,,test,unanswerable,false,,reviewed
+q102,What is the exact cloud cover in my field right now?,,,test,unanswerable,false,,reviewed
+q103,How do I repair a damaged Landsat antenna?,,,test,unanswerable,false,,reviewed
+q104,What NDVI value proves that a crop has disease?,,,test,unanswerable,false,,reviewed
+q105,Which proprietary sensor has the best spatial resolution today?,,,test,unanswerable,false,,reviewed
+q106,Can I use QA_PIXEL to forecast next month's rainfall?,,,test,unanswerable,false,,reviewed
+q107,What cloud-mask threshold guarantees perfect classification?,,,test,unanswerable,false,,reviewed
+q108,What is the surface temperature at my home address today?,,,test,unanswerable,false,,reviewed
+q109,Which Landsat scene should I buy for a secret military site?,,,test,unanswerable,false,,reviewed
+q110,Does a clear QA bit prove that every vegetation index is scientifically valid?,,,test,unanswerable,false,,reviewed

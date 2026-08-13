@@ -1,0 +1,127 @@
+name: earthlens
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.6-pg16-bookworm
+    environment:
+      POSTGRES_DB: ${EARTHLENS_POSTGRES_DB:-earthlens}
+      POSTGRES_USER: ${EARTHLENS_POSTGRES_USER:-earthlens}
+      POSTGRES_PASSWORD: ${EARTHLENS_POSTGRES_PASSWORD:-earthlens_dev_only}
+    ports:
+      - "55432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+    restart: unless-stopped
+
+  migrate:
+    image: earthlens-backend
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      EARTHLENS_ENVIRONMENT: local
+      EARTHLENS_DATABASE_URL: postgresql+psycopg://${EARTHLENS_POSTGRES_USER:-earthlens}:${EARTHLENS_POSTGRES_PASSWORD:-earthlens_dev_only}@postgres:5432/${EARTHLENS_POSTGRES_DB:-earthlens}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  prefect:
+    image: prefecthq/prefect:3.7.8-python3.11
+    command: ["prefect", "server", "start", "--host", "0.0.0.0"]
+    environment:
+      PREFECT_HOME: /root/.prefect
+    volumes:
+      - prefect_data:/root/.prefect
+    ports:
+      - "4200:4200"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:4200/api/health', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+    restart: unless-stopped
+
+  api:
+    image: earthlens-backend
+    build:
+      context: .
+    environment:
+      EARTHLENS_ENVIRONMENT: local
+      EARTHLENS_LOG_JSON: "true"
+      EARTHLENS_RETRIEVAL_MODE: ${EARTHLENS_RETRIEVAL_MODE:-hybrid_reranked}
+      EARTHLENS_RETRIEVAL_CANDIDATE_K: ${EARTHLENS_RETRIEVAL_CANDIDATE_K:-20}
+      EARTHLENS_RECIPROCAL_RANK_FUSION_K: ${EARTHLENS_RECIPROCAL_RANK_FUSION_K:-60}
+      EARTHLENS_RERANKER_CANDIDATE_K: ${EARTHLENS_RERANKER_CANDIDATE_K:-10}
+      EARTHLENS_RERANKER_MAX_LENGTH: ${EARTHLENS_RERANKER_MAX_LENGTH:-256}
+      EARTHLENS_RERANKER_MINIMUM_SCORE: ${EARTHLENS_RERANKER_MINIMUM_SCORE:--4.5}
+      EARTHLENS_ANSWER_CONFIGURATION: ${EARTHLENS_ANSWER_CONFIGURATION:-grounded_llm_v3}
+      EARTHLENS_LLM_PROVIDER: ${EARTHLENS_LLM_PROVIDER:-anthropic}
+      EARTHLENS_LLM_API_KEY: ${EARTHLENS_LLM_API_KEY:-}
+      EARTHLENS_CHAT_MODEL: ${EARTHLENS_CHAT_MODEL:-claude-sonnet-4-6}
+      EARTHLENS_LLM_PROMPT_VERSION: ${EARTHLENS_LLM_PROMPT_VERSION:-document-answer-grounded-concise-v4}
+      EARTHLENS_LLM_MAX_OUTPUT_TOKENS: ${EARTHLENS_LLM_MAX_OUTPUT_TOKENS:-700}
+      EARTHLENS_LLM_TIMEOUT_SECONDS: ${EARTHLENS_LLM_TIMEOUT_SECONDS:-30}
+      EARTHLENS_LLM_MAX_RETRIES: ${EARTHLENS_LLM_MAX_RETRIES:-2}
+      EARTHLENS_LLM_FALLBACK_TO_EXTRACTIVE: ${EARTHLENS_LLM_FALLBACK_TO_EXTRACTIVE:-true}
+      EARTHLENS_DOCUMENT_CACHE_DIR: /app/data/cache/documents
+      HF_HOME: /app/data/cache/models/huggingface
+      EARTHLENS_ARTIFACT_DIR: /app/artifacts
+      EARTHLENS_DATABASE_URL: postgresql+psycopg://${EARTHLENS_POSTGRES_USER:-earthlens}:${EARTHLENS_POSTGRES_PASSWORD:-earthlens_dev_only}@postgres:5432/${EARTHLENS_POSTGRES_DB:-earthlens}
+    volumes:
+      - artifact_data:/app/artifacts
+      - cache_data:/app/data/cache
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+  ui:
+    build:
+      context: ./ui
+    ports:
+      - "3000:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+  ingest-docs:
+    image: earthlens-backend
+    command: ["earthlens-prefect-ingest"]
+    environment:
+      EARTHLENS_ENVIRONMENT: local
+      EARTHLENS_DOCUMENT_CACHE_DIR: /app/data/cache/documents
+      HF_HOME: /app/data/cache/models/huggingface
+      PREFECT_HOME: /app/data/cache/prefect
+      PREFECT_API_URL: http://prefect:4200/api
+      EARTHLENS_DATABASE_URL: postgresql+psycopg://${EARTHLENS_POSTGRES_USER:-earthlens}:${EARTHLENS_POSTGRES_PASSWORD:-earthlens_dev_only}@postgres:5432/${EARTHLENS_POSTGRES_DB:-earthlens}
+    volumes:
+      - cache_data:/app/data/cache
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+      prefect:
+        condition: service_healthy
+    restart: "no"
+
+volumes:
+  postgres_data:
+  cache_data:
+  artifact_data:
+  prefect_data:

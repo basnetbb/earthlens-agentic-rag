@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v9
+        with:
+          version: "0.12.3"
+          enable-cache: true
+      - name: Install locked dependencies
+        run: uv sync --frozen --extra models --extra orchestration
+      - name: Check formatting
+        run: uv run ruff format --check .
+      - name: Lint
+        run: uv run ruff check .
+      - name: Type check
+        run: uv run mypy
+      - name: Test
+        run: uv run pytest -m "not live_network and not paid_model"
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: docker/setup-buildx-action@v4
+      - name: Validate Compose model
+        run: docker compose config --quiet
+      - name: Build API image
+        run: docker build --tag earthlens-api:ci .
+      - name: Smoke-test runtime image
+        run: |
+          docker run --rm --entrypoint sh earthlens-api:ci -c '
+            test "$(id -u)" -ne 0 &&
+            touch /app/artifacts/container-write-test &&
+            python -c "import earthlens.main; import rasterio"
+          '
+      - name: Build web image
+        run: docker build --tag earthlens-ui:ci ui

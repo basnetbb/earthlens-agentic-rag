@@ -1,0 +1,46 @@
+schema_version: 1
+sources:
+  - id: usgs_landsat_c2_l2_science_products
+    title: Landsat Collection 2 Level-2 Science Products
+    owner: U.S. Geological Survey
+    url: https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products
+    kind: html
+    enabled: true
+    license_status: verified_public_domain
+    license_name: USGS-authored U.S. public-domain information
+    license_url: https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted
+    attribution: U.S. Geological Survey
+    intended_use: authoritative_document_rag
+
+  - id: usgs_landsat_l2_scale_factor
+    title: How do I use a scale factor with Landsat Level-2 science products?
+    owner: U.S. Geological Survey
+    url: https://www.usgs.gov/faqs/how-do-i-use-a-scale-factor-landsat-level-2-science-products
+    kind: html
+    enabled: true
+    license_status: verified_public_domain
+    license_name: USGS-authored U.S. public-domain information
+    license_url: https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted
+    attribution: U.S. Geological Survey
+    intended_use: authoritative_document_rag
+
+  - id: usgs_landsat_c2_qa_bands
+    title: Landsat Collection 2 Quality Assessment Bands
+    owner: U.S. Geological Survey
+    url: https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands
+    kind: html
+    enabled: true
+    license_status: verified_public_domain
+    license_name: USGS-authored U.S. public-domain information
+    license_url: https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted
+    attribution: U.S. Geological Survey
+    intended_use: authoritative_document_rag
+
+  - id: microsoft_planetary_computer_stac_quickstart
+    title: Reading STAC - Planetary Computer quickstart
+    owner: Microsoft
+    url: https://planetarycomputer.microsoft.com/docs/quickstarts/reading-stac/
+    kind: html
+    enabled: false
+    license_status: reference_only_not_redistributed
+    intended_use: implementation_reference

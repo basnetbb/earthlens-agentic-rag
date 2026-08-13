@@ -1,0 +1,1 @@
+"""Validated deterministic geospatial tools."""

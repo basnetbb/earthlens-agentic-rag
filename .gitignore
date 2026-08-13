@@ -1,0 +1,37 @@
+.DS_Store
+.env
+.env.*
+.env *
+!.env.example
+.envrc
+.idea/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+ui/node_modules/
+ui/dist/
+ui/*.tsbuildinfo
+ui/vite.config.js
+ui/vite.config.d.ts
+.vscode/
+__pycache__/
+*.egg-info/
+*.py[cod]
+build/
+dist/
+htmlcov/
+.coverage
+
+# Runtime, model, and downloaded data artifacts
+artifacts/
+data/cache/
+data/downloads/
+data/images/
+data/models/
+evaluation/reports/generated/
+*.tif
+*.tiff
+*.npy
+*.npz
+*.parquet

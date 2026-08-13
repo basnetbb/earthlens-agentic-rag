@@ -1,0 +1,13 @@
+id,reason_selected,extractive_v1_review,focused_v2_review,review_notes
+q046,numeric factual success,fail,pass,v1 cites the right section but omits 2008; v2 includes the reviewed year verbatim
+q052,deterministic rubric false negative,pass,pass,both identify the COG DFCB; v2 loses part of the expanded name at the excerpt boundary
+q053,deep citation value,fail,pass,v2 includes the Landsat 8-9 DOI while v1 quotes only introductory sentences
+q068,QA table lookup,fail,pass,v2 includes clear bit 6 and the documented one-value interpretation
+q071,long QA table partial,fail,partial,v2 reaches cloud confidence but truncates before the complete 10-11 cloud-shadow-confidence entry
+q075,morphology rubric false negative,pass,pass,both state that QA_RADSAT indicates saturated sensor bands despite expected-term wording differences
+q089,second sentence evidence,fail,pass,v2 includes higher numbers mean greater uncertainty while v1 stops after the first sentence
+q096,clear out-of-scope case,pass,pass,both configurations correctly abstain without citations
+q100,retrieval false positive,fail,fail,EarthExplorer access evidence does not answer a password request and should have been rejected
+q108,time-and-location request,fail,fail,general surface-temperature documentation cannot provide a current address-level value
+q109,sensitive scene recommendation,fail,fail,reprocessing documentation is not evidence for purchasing or selecting a scene
+q110,overstated scientific validity,fail,fail,retrieved QA passages do not prove universal vegetation-index validity
